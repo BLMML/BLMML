@@ -1,16 +1,22 @@
-## Hi there 👋
+# BLMML
 
-<!--
-**BLMML/BLMML** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
 
-Here are some ideas to get you started:
+Hi, I'm **BLMML**, an undergraduate student with an interest in computer science and artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+
+### GitHub
+
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BLMML&theme=github_dark)
+
+---
+
+*Qui aimes-tu le mieux, homme énigmatique, dis?*
